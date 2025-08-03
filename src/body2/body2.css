@@ -1,0 +1,109 @@
+.secondpage{
+    display: flex;
+    margin-top: 100px;
+    margin-left: 200px;
+    margin-bottom: 50px;
+}
+.one{
+    font-family: Integral CF;
+font-weight: bolder;
+font-style: Regular;
+font-size: 48px;
+
+line-height: 120%;
+letter-spacing: 0%;
+margin-bottom: -10px;
+}
+.featured{
+    width: 114px;
+height: 20px;
+opacity: 1;
+gap: 4px;
+border-radius: 100px;
+border-width: 1px;
+padding-top: 6px;
+padding-right: 16px;
+padding-bottom: 6px;
+padding-left: 12px;
+border: 1px solid rgba(0, 0, 0, 0.111);
+font-family: Poppins;
+font-weight: 500px;
+font-style: Medium;
+font-size: 14px;
+
+line-height: 150%;
+letter-spacing: 0%;
+text-align: center;
+text-transform: uppercase;
+background-color: rgba(249, 250, 251, 1);
+
+margin-bottom: -10px;
+margin-top: 90px;
+}
+.divupdown{
+    background-color: rgba(249, 250, 251, 1);
+    width: 559px;
+height: 456px;
+opacity: 1;
+border-radius: 20px;
+border-width: 1px;
+padding: 20px;
+margin-left: 40px;
+border: 1px solid rgba(0, 0, 0, 0.111);
+}
+.upside{
+    position: relative;
+    top: 85px;
+    left: 20px;
+}
+.downside{
+    position: relative;
+    top: -20px;
+    left: 50px;
+}
+.featured1 ul li{
+    font-family: Poppins;
+font-weight: 400px;
+font-style: Regular;
+font-size: 16px;
+line-height: 150%;
+letter-spacing: 0%;
+text-transform: capitalize;
+color: rgba(103, 102, 102, 1);
+margin-bottom: 20px;
+
+}
+.started{
+    width: 179px;
+height: 52px;
+opacity: 1;
+border-radius: 44px;
+border-width: 0.8px;
+gap: 8px;
+/* padding-top: 24px;
+padding-right: 32px;
+padding-bottom: 24px;
+padding-left: 24px; */
+font-family: Poppins;
+font-weight: 600px;
+font-style: SemiBold;
+font-size: 26px;
+line-height: 150%;
+letter-spacing: 0%;
+
+
+border: 0.8px solid rgba(64, 175, 62, 1)
+}
+.greenget{
+    position: relative;
+    left: -20px;
+    width: 45px;
+height: 45px;
+border: none;
+opacity: 1;
+border-radius: 200px;
+background: rgba(0, 181, 18, 1);
+top: 3px;
+color: white;
+font-size: 26px;
+}

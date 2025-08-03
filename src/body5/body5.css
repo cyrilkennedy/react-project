@@ -1,0 +1,205 @@
+.cover{
+    width: 100%;
+height: 640px;
+
+gap: 60px;
+
+opacity: 1;
+
+background: rgba(246, 249, 248, 1);
+
+}
+.textbox{
+    position: relative;
+    top: 10px;
+}
+.test{
+
+    margin-top: 70px;
+    margin-left: 700px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 141px;
+height: 33px;
+
+opacity: 1;
+
+border-radius: 100px;
+border-width: 1px;
+
+background: rgba(249, 250, 251, 1);
+border: 1px solid rgba(234, 236, 240, 1);
+
+}
+.test h1{
+    font-family: Poppins;
+font-weight: 500px;
+font-style: Medium;
+font-size: 14px;
+
+line-height: 150%;
+letter-spacing: 0%;
+text-align: center;
+text-transform: uppercase;
+
+position: relative;
+    top: 1px;
+    left: -15px;
+    text-align: center;
+font-family: Poppins;
+font-weight: 500px;
+font-style: Medium;
+font-size: 14px;
+
+line-height: 150%;
+letter-spacing: 0%;
+text-align: center;
+text-transform: uppercase;
+color: rgba(3, 27, 29, 1);
+
+}
+.test img{
+    left: 10px;
+    position: relative;
+}
+.client{
+    font-family: Integral CF;
+font-weight: 400px;
+font-style: Regular;
+font-size: 48px;
+
+
+line-height: 120%;
+letter-spacing: 0%;
+text-align: center;
+text-transform: capitalize;
+
+}
+.ceo{
+    width: 361px;
+height: 351px;
+
+opacity: 1;
+gap: 10px;
+border-radius: 20px;
+padding-top: 36px;
+padding-right: 47px;
+padding-bottom: 36px;
+padding-left: 0px;
+
+padding-left: 20px;
+
+background: rgba(255, 255, 255, 1);
+
+
+margin-left: 60px;
+}
+.ceo1{
+    width: 361px;
+height: 351px;
+
+opacity: 1;
+gap: 10px;
+border-radius: 20px;
+padding-top: 36px;
+padding-right: 47px;
+padding-bottom: 36px;
+padding-left: 0px;
+
+padding-left: 20px;
+
+background: rgba(0, 72, 82, 1);
+
+color: white;
+
+
+margin-left: 60px;
+}
+.comma{
+    margin-left: 20px;
+}
+.like{
+    font-family: Poppins;
+font-weight: 400px;
+font-style: Regular;
+font-size: 26px;
+
+line-height: 150%;
+letter-spacing: 0%;
+color: rgba(22, 25, 25, 1);
+
+}
+.like1{
+    font-family: Poppins;
+font-weight: 400px;
+font-style: Regular;
+font-size: 26px;
+
+line-height: 150%;
+letter-spacing: 0%;
+color: rgba(255, 255, 255, 1);
+
+}
+.ceoimg{
+    width: 70px;
+    position: relative;
+    /* left: -10px; */
+    top: 6px;
+}
+.star{
+    position: relative;
+    top: -40px;
+    left: 20px;
+}
+.position{
+    font-family: Poppins;
+font-weight: 400px;
+font-style: Regular;
+font-size: 18px;
+
+
+line-height: 100%;
+letter-spacing: 0%;
+
+color: rgba(69, 71, 71, 1);
+
+top: -80px;
+left: 90px;
+position: relative;
+}
+.name{
+    font-family: Poppins;
+font-weight: 500px;
+font-style: Medium;
+font-size: 26px;
+
+
+line-height: 100%;
+letter-spacing: 0%;
+
+;
+top: -60px;
+left: 90px;
+position: relative;
+}
+.position1{
+    font-family: Poppins;
+font-weight: 400px;
+font-style: Regular;
+font-size: 18px;
+
+
+line-height: 100%;
+letter-spacing: 0%;
+
+color: rgba(255, 255, 255, 1);
+
+top: -80px;
+left: 90px;
+position: relative;
+}
+.ceofather{
+    display: flex;
+}
